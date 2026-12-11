@@ -2,6 +2,8 @@
 
 > ไม่มีตัวเลขที่กุขึ้นแม้แต่ตัวเดียว — คู่มือภาคสนาม 6 เดือนของเวิร์กโฟลว์ AI: พรอมต์ โค้ด และการตรวจสอบ ครบถ้วน
 
+🧰 หากต้องการลองโครงสร้างหน่วยความจำ hook และการทบทวนที่หนังสือเล่มนี้สร้างขึ้นได้ทันที → [harness-starter-kit](https://github.com/eremes81/harness-starter-kit)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Korean Original](https://img.shields.io/badge/ต้นฉบับ-%ED%95%9C%EA%B5%AD%EC%96%B4%20(Korean)-blue.svg)](https://github.com/eremes81/game-design-ai-practice)
 [![Amazon Kindle (EN)](https://img.shields.io/badge/Amazon%20Kindle-%249.99-FF9900.svg)](https://www.amazon.com/dp/B0H421TWBM)
