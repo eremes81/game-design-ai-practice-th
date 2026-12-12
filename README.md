@@ -4,6 +4,8 @@
 
 🧰 หากต้องการลองโครงสร้างหน่วยความจำ hook และการทบทวนที่หนังสือเล่มนี้สร้างขึ้นได้ทันที → [harness-starter-kit](https://github.com/eremes81/harness-starter-kit)
 
+🧭 ฮาร์เนสทั้งชุดที่ผู้เขียนใช้จริง (Claude Code · Codex · Gemini CLI · Grok Build) → [personal-harness-kit](https://github.com/eremes81/personal-harness-kit/blob/main/README.th.md)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Korean Original](https://img.shields.io/badge/ต้นฉบับ-%ED%95%9C%EA%B5%AD%EC%96%B4%20(Korean)-blue.svg)](https://github.com/eremes81/game-design-ai-practice)
 [![Amazon Kindle (EN)](https://img.shields.io/badge/Amazon%20Kindle-%249.99-FF9900.svg)](https://www.amazon.com/dp/B0H421TWBM)
